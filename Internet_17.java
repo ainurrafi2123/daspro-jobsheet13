@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Internet<NoAbsen> {
+public class Internet_17 {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
